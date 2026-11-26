@@ -1,0 +1,14 @@
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.GeneratedMSBuildEditorConfig.editorconfig
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.AssemblyInfoInputs.cache
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.AssemblyInfo.cs
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.csproj.CoreCompileInputs.cache
+/Users/artur/Documents/LAB07/bin/Debug/net10.0/LAB07
+/Users/artur/Documents/LAB07/bin/Debug/net10.0/LAB07.deps.json
+/Users/artur/Documents/LAB07/bin/Debug/net10.0/LAB07.runtimeconfig.json
+/Users/artur/Documents/LAB07/bin/Debug/net10.0/LAB07.dll
+/Users/artur/Documents/LAB07/bin/Debug/net10.0/LAB07.pdb
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.dll
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/refint/LAB07.dll
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.pdb
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/LAB07.genruntimeconfig.cache
+/Users/artur/Documents/LAB07/obj/Debug/net10.0/ref/LAB07.dll
